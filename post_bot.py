@@ -10,7 +10,7 @@ from beem.account import Account
 # =========================================================================
 # GITHUB ACTIONS RUNTIME DELAY BUFFER
 # =========================================================================
-random_delay_seconds = random.randint(60, 600)
+random_delay_seconds = random.randint(0, 90)
 print(f"[DELAY] Sleeping {random_delay_seconds / 60:.1f} minutes before running...")
 time.sleep(random_delay_seconds)
 
