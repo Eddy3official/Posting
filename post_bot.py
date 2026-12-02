@@ -19,7 +19,7 @@ time.sleep(random_delay_seconds)
 # =========================================================================
 MY_ACCOUNT = "gikunju"
 TARGET_COMMUNITIES = [
-    "hive-166405"
+    "hive-185836"
 ]
 BASE_TAGS = ["history", "stories", "steemexclusive"]
 MIN_RC_THRESHOLD = 60.0
