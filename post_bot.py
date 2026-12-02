@@ -27,7 +27,7 @@ TARGET_COMMUNITIES = [
 ]
 
 BASE_TAGS = ["history", "stories", "steemexclusive"]
-MIN_RC_THRESHOLD = 90.0
+MIN_RC_THRESHOLD = 100.0
 BENEFICIARY_ACCOUNT = "gikunju"
 BENEFICIARY_WEIGHT = 10000  # 10000 = 100.00% on Steem
 
