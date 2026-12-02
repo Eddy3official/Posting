@@ -28,7 +28,7 @@ TARGET_COMMUNITIES = [
 
 BASE_TAGS = ["history", "stories", "steemexclusive"]
 MIN_RC_THRESHOLD = 100.0
-BENEFICIARY_ACCOUNT = "gikunju"
+BENEFICIARY_ACCOUNT = "blog.god"
 BENEFICIARY_WEIGHT = 10000  # 10000 = 100.00% on Steem
 
 HOMMAGE_URL = "https://chromewebstore.google.com/detail/empty-title/gepddagaajclednflogimfmpoejjkcnj"
