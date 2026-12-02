@@ -20,7 +20,7 @@ time.sleep(random_delay_seconds)
 # =========================================================================
 ACCOUNTS = ["kavii", "gikunju", "surya-mani", "aanya-divya"]
 
-# Deduplicated community list (hive-150487 and hive-185836)
+# Community list (hive-150487 and hive-185836)
 TARGET_COMMUNITIES = [
     "hive-150487",
     "hive-185836",
@@ -28,7 +28,7 @@ TARGET_COMMUNITIES = [
 
 BASE_TAGS = ["history", "stories", "steemexclusive"]
 MIN_RC_THRESHOLD = 90.0
-BENEFICIARY_ACCOUNT = "blog.god"
+BENEFICIARY_ACCOUNT = "gikunju"
 BENEFICIARY_WEIGHT = 10000  # 10000 = 100.00% on Steem
 
 HOMMAGE_URL = "https://chromewebstore.google.com/detail/empty-title/gepddagaajclednflogimfmpoejjkcnj"
@@ -1522,7 +1522,7 @@ try:
         f"{footer_attribution}"
     )
 
-    # Pick random community from deduplicated list
+    # Pick random community from the list
     unique_communities = list(dict.fromkeys(TARGET_COMMUNITIES))
     target_community = random.choice(unique_communities)
     print(f"[STEP 6/7] Selected target community: {target_community} (from {unique_communities})")
@@ -1538,7 +1538,7 @@ try:
         if clean_t and clean_t not in final_tags:
             final_tags.append(clean_t)
 
-    # Configure 100% beneficiary to blog.god (unless selected_account IS blog.god)
+    # Configure 100% beneficiary to the candidate (unless selected_account IS candidate)
     post_kwargs = {
         "title": post_title,
         "body": post_body,
