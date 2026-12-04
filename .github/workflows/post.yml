@@ -37,5 +37,6 @@ jobs:
           SURYA_MANI_POSTING_KEY: ${{ secrets.SURYA_MANI_POSTING_KEY }}
           AANYA_DIVYA_POSTING_KEY: ${{ secrets.AANYA_DIVYA_POSTING_KEY }}
           VLA_DIMIR_POSTING_KEY: ${{ secrets.VLA_DIMIR_POSTING_KEY }}
+          FREEMANJ_POSTING_KEY: ${{ secrets.FREEMANJ_POSTING_KEY }}
           PYTHONUNBUFFERED: '1'
         run: python post_bot.py
