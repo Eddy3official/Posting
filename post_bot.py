@@ -18,7 +18,7 @@ time.sleep(random_delay_seconds)
 # =========================================================================
 # 1. CONFIGURATION
 # =========================================================================
-ACCOUNTS = ["kavii", "gikunju", "surya-mani", "aanya-divya", "vla-dimir"]
+ACCOUNTS = ["kavii", "gikunju", "surya-mani", "aanya-divya", "vla-dimir", "freemanj"]
 
 # Community list (hive-150487 and hive-185836)
 TARGET_COMMUNITIES = [
