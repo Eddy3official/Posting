@@ -13,8 +13,8 @@ from beem.account import Account
 # =========================================================================
 # STEP 0: GITHUB ACTIONS RUNTIME DELAY BUFFER
 # =========================================================================
-MIN_DELAY_SECONDS = 30
-MAX_DELAY_SECONDS = 240  # Wider jitter (0.5-4 min) avoids cron-minute clustering
+MIN_DELAY_SECONDS = 0
+MAX_DELAY_SECONDS = 0  # Wider jitter (0.5-4 min) avoids cron-minute clustering
 random_delay_seconds = random.randint(MIN_DELAY_SECONDS, MAX_DELAY_SECONDS)
 print("[BOOT] Initializing Multi-Account Steem Persona Bot...")
 print(
