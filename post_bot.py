@@ -20,7 +20,7 @@ time.sleep(random_delay_seconds)
 # =========================================================================
 # 1. CONFIGURATION & SCALABLE PERSONA SYSTEM
 # =========================================================================
-ACCOUNTS = ["kavii", "gikunju", "surya-mani", "aanya-divya", "vla-dimir", "freemanj"]
+ACCOUNTS = ["kavii", "gikunju", "surya-mani", "aanya-divya", "vla-dimir", "freemanj", "zikray"]
 
 # Single target community (preserved as requested)
 TARGET_COMMUNITIES = [
@@ -85,6 +85,7 @@ ACCOUNT_PERSONA_MAP = {
     "aanya-divya": "sensory_storyteller",
     "vla-dimir": "micro_fact_curator",
     "freemanj": "reflective_philosopher",
+    "zikray": "analytical_explainer",
 }
 
 # =========================================================================
