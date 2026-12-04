@@ -40,9 +40,8 @@ BENEFICIARY_WEIGHT = 10000  # 10000 = 100.00% on Steem
 HISTORY_SCAN_LIMIT = 100    # Posts checked per account to prevent repeats
 POST_RETRY_ATTEMPTS = 3
 
-# Disabled by default: an identical footer link across all accounts is a strong
-# on-chain fingerprint linking bots together. Set to True only if required.
-INCLUDE_FOOTER = False
+# Restored: includes the Steemit Enhancer hommage attribution footer on every post
+INCLUDE_FOOTER = True
 HOMMAGE_URL = "https://chromewebstore.google.com/detail/empty-title/gepddagaajclednflogimfmpoejjkcnj"
 
 STEEM_NODES = [
