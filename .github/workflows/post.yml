@@ -39,5 +39,6 @@ jobs:
           VLA_DIMIR_POSTING_KEY: ${{ secrets.VLA_DIMIR_POSTING_KEY }}
           FREEMANJ_POSTING_KEY: ${{ secrets.FREEMANJ_POSTING_KEY }}
           ZIKRAY_POSTING_KEY: ${{ secrets.ZIKRAY_POSTING_KEY }}
+          JEHAN11_POSTING_KEY: ${{ secrets.JEHAN11_POSTING_KEY }}
           PYTHONUNBUFFERED: '1'
         run: python post_bot.py
