@@ -22,8 +22,7 @@ ACCOUNTS = ["kavii", "gikunju", "surya-mani", "aanya-divya"]
 
 # Community list (hive-150487 and hive-185836)
 TARGET_COMMUNITIES = [
-    "hive-150487",
-    "hive-185836",
+    "hive-129948",
 ]
 
 BASE_TAGS = ["history", "stories", "steemexclusive"]
