@@ -14,7 +14,7 @@ from beem.account import Account
 # STEP 0: GITHUB ACTIONS RUNTIME DELAY BUFFER
 # =========================================================================
 MIN_DELAY_SECONDS = 0
-MAX_DELAY_SECONDS = 300  # Wider jitter
+MAX_DELAY_SECONDS = 0  # Wider jitter
 random_delay_seconds = random.randint(MIN_DELAY_SECONDS, MAX_DELAY_SECONDS)
 print("[BOOT] Initializing Multi-Account Steem Persona Bot...")
 print(
@@ -26,7 +26,15 @@ time.sleep(random_delay_seconds)
 # =========================================================================
 # 1. CONFIGURATION & SCALABLE PERSONA SYSTEM
 # =========================================================================
-ACCOUNTS = ["kavii", "gikunju", "surya-mani", "aanya-divya", "vla-dimir", "freemanj", "zikray"]
+ACCOUNTS = [
+    "kavii",
+    "gikunju",
+    "surya-mani",
+    "aanya-divya",
+    "vla-dimir",
+    "freemanj",
+    "zikray",
+]
 
 # Single target community (preserved as requested)
 TARGET_COMMUNITIES = [
