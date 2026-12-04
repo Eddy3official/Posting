@@ -34,7 +34,7 @@ ACCOUNTS = [
     "vla-dimir",
     "freemanj",
     "zikray",
-    "jehan11,
+    "jehan11",
 ]
 
 # Single target community (preserved as requested)
