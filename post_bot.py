@@ -61,11 +61,9 @@ STEEM_NODES = [
     "https://steem-proxy.gikunju.workers.dev",
 ]
 
-# Realistic frontend app identifiers so json_metadata does not broadcast "beem/..."
 APP_IDENTIFIERS = [
     "steemit/0.1",
-    "ecency/3.0.40-vision",
-    "peakd/2026.1.1",
+    "steemit/0.2",
 ]
 
 # Reusable Personas: Add new accounts to ACCOUNT_PERSONA_MAP below,
