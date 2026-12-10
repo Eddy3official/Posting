@@ -35,6 +35,7 @@ ACCOUNTS = [
     "freemanj",
     "zikray",
     "jehan11",
+    "blog.god",
 ]
 
 # Single target community (preserved as requested)
@@ -110,6 +111,7 @@ ACCOUNT_PERSONA_MAP = {
     "vla-dimir": "micro_fact_curator",
     "freemanj": "reflective_philosopher",
     "zikray": "analytical_explainer",
+    "blog.god":"cultural_essayist",
 }
 
 # =========================================================================
