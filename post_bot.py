@@ -39,7 +39,7 @@ ACCOUNTS = [
 
 # Single target community (preserved as requested)
 TARGET_COMMUNITIES = [
-    "hive-185836",
+    "hive-166405",
 ]
 
 # 95.0% prevents false skips when an account is at 99.9% RC from normal activity
