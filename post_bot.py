@@ -4140,7 +4140,7 @@ def get_persona_for_account(account_name):
 
 
 def get_posting_key_for_account(account_name):
-    normalized_upper = f"{account_name.replace('-', '_').upper()}_POSTING_KEY"
+    normalized_upper = f"{re.sub(r'[^a-zA-Z0-9]', '_', account_name).upper()}_POSTING_KEY"
     exact_lower = f"{account_name}_posting_key"
     exact_upper = f"{account_name.upper()}_POSTING_KEY"
 
