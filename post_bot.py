@@ -4321,7 +4321,7 @@ if __name__ == "__main__":
 
         post_graphics = list(dict.fromkeys(IMAGE_URL))
         post_image = random.choice(post_graphics)
-        post_body = format_post_body(selected_post, persona_cfg["markdown_style"], footer_attribution)
+        post_body = format_post_body(selected_post, persona_cfg["markdown_style"], footer_attribution, post_image)
         
         unique_communities = list(dict.fromkeys(TARGET_COMMUNITIES))
         target_community = random.choice(unique_communities)
