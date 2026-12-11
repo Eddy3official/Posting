@@ -28,7 +28,6 @@ time.sleep(random_delay_seconds)
 # =========================================================================
 ACCOUNTS = [
     "kavii",
-    "gikunju",
     "surya-mani",
     "aanya-divya",
     "vla-dimir",
@@ -38,13 +37,17 @@ ACCOUNTS = [
     "blog.god",
 ]
 
+IMAGE_URL = [
+    "https://cdn.steemitimages.com/DQmeV2b9NMi5k7tURoNTezuuMBqvS2WWL3v3gnyUADvwrin/1000005565.jpg",
+]
+
 # Single target community (preserved as requested)
 TARGET_COMMUNITIES = [
     "hive-166405",
 ]
 
 # 95.0% prevents false skips when an account is at 99.9% RC from normal activity
-MIN_RC_THRESHOLD = 100.0
+MIN_RC_THRESHOLD = 80.0
 BENEFICIARY_ACCOUNT = "steemtax"
 BENEFICIARY_WEIGHT = 10000  # 10000 = 100.00% on Steem
 HISTORY_SCAN_LIMIT = 100    # Posts checked per account to prevent repeats
@@ -4316,8 +4319,10 @@ if __name__ == "__main__":
                 f'</div>'
             )
 
+        post_graphics = list(dict.fromkeys(IMAGE_URL))
+        post_image = random.choice(post_graphics)
         post_body = format_post_body(selected_post, persona_cfg["markdown_style"], footer_attribution)
-
+        
         unique_communities = list(dict.fromkeys(TARGET_COMMUNITIES))
         target_community = random.choice(unique_communities)
         now_utc = datetime.datetime.now(datetime.timezone.utc)
@@ -4339,6 +4344,7 @@ if __name__ == "__main__":
             "parent_permlink": target_community,
             "json_metadata": {
                 "tags": final_tags,
+                "image": [post_image],
                 "app": random.choice(APP_IDENTIFIERS),
                 "format": "markdown",
             },
