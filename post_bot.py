@@ -58,9 +58,9 @@ TARGET_COMMUNITIES = [
 ]
 
 # 95.0% prevents false skips when an account is at 99.9% RC from normal activity
-MIN_RC_THRESHOLD = 80.0
-BENEFICIARY_ACCOUNT = "steemtax"
-BENEFICIARY_WEIGHT = 0  # 10000 = 100.00% on Steem
+MIN_RC_THRESHOLD = 10.0
+BENEFICIARY_ACCOUNT = ""
+BENEFICIARY_WEIGHT = 10000  # 10000 = 100.00% on Steem
 HISTORY_SCAN_LIMIT = 100    # Posts checked per account to prevent repeats
 POST_RETRY_ATTEMPTS = 3
 
@@ -4345,6 +4345,14 @@ if __name__ == "__main__":
         if post_permlink in used_permlinks:
             post_permlink = f"{post_permlink[:44]}-{uuid.uuid4().hex[:4]}"
 
+        # Build beneficiaries safely: skipped automatically if weight <= 0 or account is blank
+        beneficiaries = []
+        if BENEFICIARY_ACCOUNT and BENEFICIARY_ACCOUNT.strip() and BENEFICIARY_WEIGHT > 0:
+            beneficiaries.append({
+                "account": BENEFICIARY_ACCOUNT.strip(),
+                "weight": int(BENEFICIARY_WEIGHT),
+            })
+
         post_kwargs = {
             "title": post_title,
             "body": post_body,
@@ -4357,27 +4365,16 @@ if __name__ == "__main__":
                 "tags": final_tags,
                 "image": [post_image],
                 "app": random.choice(APP_IDENTIFIERS),
-                "format": "markdown",
             },
         }
 
-        if selected_account.lower() != BENEFICIARY_ACCOUNT.lower():
-            post_kwargs["beneficiaries"] = [
-                {"account": BENEFICIARY_ACCOUNT, "weight": BENEFICIARY_WEIGHT}
-            ]
-            print(f"[REWARDS] Beneficiary set: 100% ({BENEFICIARY_WEIGHT}) -> @{BENEFICIARY_ACCOUNT}")
+        if beneficiaries:
+            post_kwargs["beneficiaries"] = beneficiaries
 
-        print("[STEP 6/7] Broadcasting post to Steem blockchain...")
-        print(f"          Author    : @{selected_account} ({persona_name}, RC: {selected_rc:.2f}%)")
-        print(f"          Community : {target_community}")
-        print(f"          Permlink  : {post_permlink}")
-        print(f"          Tags      : {final_tags}")
-
+        print(f"[STEP 6/7] Broadcasting post as @{selected_account} to {target_community}...")
         broadcast_with_retries(stm, post_kwargs, attempts=POST_RETRY_ATTEMPTS)
+        print(f"[STEP 7/7] Success! Published '{post_title}' (@{selected_account}/{post_permlink}).")
 
-        print("[STEP 7/7] Published successfully!")
-        print(f"[SUCCESS] View post: https://steemit.com/{target_community}/@{selected_account}/{post_permlink}")
-
-    except Exception as e:
-        print(f"[CRITICAL] Execution failed: {e}")
+    except Exception as fatal_err:
+        print(f"[FATAL] Unhandled error: {fatal_err}")
         sys.exit(1)
