@@ -60,7 +60,7 @@ TARGET_COMMUNITIES = [
 # 95.0% prevents false skips when an account is at 99.9% RC from normal activity
 MIN_RC_THRESHOLD = 80.0
 BENEFICIARY_ACCOUNT = "steemtax"
-BENEFICIARY_WEIGHT = 100  # 100 = 1.00% on Steem
+BENEFICIARY_WEIGHT = 0  # 10000 = 100.00% on Steem
 HISTORY_SCAN_LIMIT = 100    # Posts checked per account to prevent repeats
 POST_RETRY_ATTEMPTS = 3
 
