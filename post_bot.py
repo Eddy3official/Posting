@@ -54,7 +54,7 @@ IMAGE_URL =[
 
 # Single target community (preserved as requested)
 TARGET_COMMUNITIES = [
-    "hive-166405",
+    "hive-185836",
 ]
 
 # 95.0% prevents false skips when an account is at 99.9% RC from normal activity
